@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Rental Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="form-wrapper">
+
+    <!-- Start FORM -->
+    <form onsubmit="submitForm(event)">
+
+        <!-- HEADER CARD -->
+        <div class="header-card">
+            <div class="top-purple-strip"></div>
+
+            <div class="header-content">
+                <h1 class="form-title">Room Rental</h1>
+                <hr class="title-underline">
+                <p class="form-description">Please complete the registration form below.</p>
+                <p class="required-text"><span class="red">*</span> Indicates required question</p>
+            </div>
+        </div>
+
+        <!-- PERSONAL INFORMATION CARD -->
+        <div class="parent-card">
+            <h2 class="card-title">Personal Information</h2>
+
+            <div class="question-card">
+                <label class="question">Full Name: <span class="red">*</span></label>
+                <input type="text" class="text-input" name="fullName" required>
+            </div>
+
+            <div class="question-card">
+                <label class="question">Gmail:</label>
+                <input type="email" class="text-input" name="gmail">
+            </div>
+        </div>
+
+        <!-- ROOM INFORMATION CARD -->
+        <div class="parent-card">
+            <h2 class="card-title">Room Information</h2>
+
+            <div class="question-card">
+                <label class="question">Distance from KU gate (meters): <span class="red">*</span></label>
+                <input type="number" class="text-input numeric-input" name="distance" required>
+                <span class="help" title="Estimated">?</span>
+            </div>
+
+            <div class="question-card">
+                <label class="question">Internet bandwidth (Mbps): <span class="red">*</span></label>
+                <input type="number" class="text-input numeric-input" name="bandwidth" required>
+                <span class="help" onclick="showHelp('Go to fast.com to check your internet speed')">?</span>
+            </div>
+
+            <div class="question-card">
+                <label class="question">Water availability: <span class="red">*</span></label>
+                <div class="options">
+                    <label><input type="radio" name="water" required> Cold water</label>
+                    <label><input type="radio" name="water"> Hot water</label>
+                    <label><input type="radio" name="water"> Both</label>
+                    <label><input type="radio" name="water"> None</label>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <label class="question">Number of windows: <span class="red">*</span></label>
+                <select class="select-box" name="windows" required>
+                    <option value="" disabled selected>Select</option>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5</option>
+                    <option>6</option>
+                    <option>7</option>
+                </select>
+            </div>
+
+            <div class="question-card">
+                <label class="question">Does sunlight enter your room? <span class="red">*</span></label>
+                <div class="options-inline">
+                    <label><input type="radio" name="sunlight" required> Yes</label>
+                    <label><input type="radio" name="sunlight"> No</label>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <label class="question">Room size (ft × ft): <span class="red">*</span></label>
+                <input type="text" class="text-input" name="roomSize" placeholder="e.g., 10 × 12" required>
+            </div>
+
+            <div class="question-card">
+                <label class="question">Does your room have attached bathroom? <span class="red">*</span></label>
+                <div class="options-inline">
+                    <label><input type="radio" name="bathroom" required> Yes</label>
+                    <label><input type="radio" name="bathroom"> No</label>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <label class="question">Monthly room price (Rs): <span class="red">*</span></label>
+                <input type="number" class="text-input numeric-input" name="price" required>
+            </div>
+        </div>
+
+        <!-- BUTTONS (OUTSIDE ANY CARD) -->
+        <div class="form-buttons">
+            <button type="reset" class="reset-btn">Reset</button>
+            <button type="submit" class="submit-btn">Submit</button>
+        </div>
+
+    </form>
+    <!-- END FORM -->
+
+</div>
+
+<script type="module" src="script.js"></script>
+
+</body>
+
+</html>
